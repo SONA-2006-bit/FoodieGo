@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FoodieGO Menu</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<nav class="menu-navbar">
+
+    <h1>FoodieGO</h1>
+
+    <div class="search-box">
+        <input type="text" id="search" placeholder="Search your favourite food...">
+    </div>
+
+    <a href="cart.html" class="cart-icon">
+        🛒 <span id="cart-count">0</span>
+    </a>
+
+</nav>
+
+
+<section class="categories">
+    
+    <button class="category active"
+    data-filter="all">🍽️ All</button>
+
+    <button class="category"
+    data-filter="burger">🍔 Burger</button>
+
+    <button class="category"
+    data-filter="pizza">🍕 Pizza</button>
+
+    <button class="category"
+    data-filter="biriyani">🍛 Biryani</button>
+
+    <button class="category"
+    data-filter="noodles">🍜 Noodles</button>
+
+    <button class="category"
+    data-filter="momos">🥟 Momos</button>
+
+</section>
+<section class="food-container">
+
+    <div class="food-card"data-category="burger">
+
+        <img src="images/burger.jpeg" alt="Burger">
+
+        <h3>Cheese Burger</h3>
+
+        <p>Juicy grilled beef with cheese.</p>
+
+        <div class="food-info">
+
+            <span>⭐ 4.8</span>
+
+            <span>₹199</span>
+
+        </div>
+
+        <button id="burger-cart">Add to Cart</button>
+
+    </div>
+<div class="food-card"data-category="pizza">
+
+        <img src="images/pizza.jpeg" alt="Burger">
+
+        <h3>Pepperoni Pizza</h3>
+
+        <p>Crispy crust with cheese.</p>
+
+        <div class="food-info">
+
+            <span>⭐ 4.9</span>
+
+            <span>₹299</span>
+
+        </div>
+
+        <button id="pizza-cart">Add to Cart</button>
+
+    </div><div class="food-card"data-category="biriyani">
+
+        <img src="images/biriyani.jpeg" alt="Burger">
+
+        <h3>Chicken Biryani</h3>
+
+        <p>Authentic Kerala style dum biryani.</p>
+
+        <div class="food-info">
+
+            <span>⭐ 4.8</span>
+
+            <span>₹249</span>
+
+        </div>
+
+        <button id="biriyani-cart">Add to Cart</button>
+
+    </div><div class="food-card"data-category="noodles">
+
+        <img src="images/noodles.jpeg" alt="Burger">
+
+        <h3>Hakka Noodles</h3>
+
+        <p>Stir-fried noodles with fresh vegetables.</p>
+
+        <div class="food-info">
+
+            <span>⭐ 4.7</span>
+
+            <span>₹179</span>
+
+        </div>
+
+        <button id="noodles-cart">Add to Cart</button>
+
+    </div><div class="food-card"data-category="momos">
+
+        <img src="images/momos.jpeg" alt="Burger">
+
+        <h3>Chicken Momos</h3>
+
+        <p>Steamed momos served with spicy chutney.</p>
+
+        <div class="food-info">
+
+            <span>⭐ 4.8</span>
+
+            <span>₹159</span>
+
+        </div>
+
+        <button id="momos-cart">Add to Cart</button>
+
+    </div>
+    
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

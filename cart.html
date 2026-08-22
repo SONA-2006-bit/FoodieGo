@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodieGO Cart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">FoodieGO</div>
+
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="cart.html">Cart</a></li>
+    </ul>
+</nav>
+
+<section class="cart-page">
+
+    <h1>Your Cart 🛒</h1>
+
+    <!-- Cart items will be created by JavaScript -->
+    <div class="cart-container" id="cart-container"></div>
+
+    <div class="cart-summary">
+        <h2>Total : ₹<span id="total">0</span></h2>
+
+    <a href="checkout.html">
+        <button class="checkout-btn">
+            Proceed to Checkout 
+        </button>
+    </a>
+    </div>
+
+</section>
+
+<script src="cart.js"></script>
+
+</body>
+</html>

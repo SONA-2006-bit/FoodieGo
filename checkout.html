@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - FoodieGO</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="logo">FoodieGO</div>
+
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="cart.html">Cart</a></li>
+    </ul>
+</nav>
+
+<section class="checkout-page">
+
+    <h1>Checkout 🛍️</h1>
+
+    <form class="checkout-form">
+
+        <input type="text" placeholder="Full Name" required>
+
+        <input type="tel" placeholder="Phone Number" required>
+
+        <textarea placeholder="Delivery Address" rows="4" required></textarea>
+
+        <h3>Payment Method</h3>
+
+        <label>
+            <input type="radio" name="payment" checked>
+            Cash on Delivery
+        </label>
+
+        <label>
+            <input type="radio" name="payment">
+            UPI
+        </label>
+
+        <label>
+            <input type="radio" name="payment">
+            Credit / Debit Card
+        </label>
+
+        
+    <button type="button" class="checkout-btn"onclick="placeOrder()">
+        Place Order
+    </button>
+
+
+    </form>
+
+    <p style="text-align:center; margin-top:20px; color:gray;">
+        Demo Project • Orders are not actually processed.
+    </p>
+
+</section>
+
+<script>
+function placeOrder() {
+    localStorage.removeItem("cart");
+    window.location.href = "success.html";
+}
+</script>
+
+</body>
+</html>
